@@ -1,1 +1,3 @@
-1. Коллекция pcap-файлов вендора `Network Forensics`.
+1. Коллекция pcap-файлов вендора [Network Forensics](http://www.netresec.com/?page=PcapFiles).
+2. SecRepo.com - [Samples of Security Related Data](http://www.secrepo.com/#about).
+3. Wireshark [Sample captures](https://wiki.wireshark.org/SampleCaptures).
