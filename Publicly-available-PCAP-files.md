@@ -4,3 +4,4 @@
 2. SecRepo.com - [Samples of Security Related Data](http://www.secrepo.com/#about).
 3. Wireshark [Sample captures](https://wiki.wireshark.org/SampleCaptures).
 4. Center for Applied Internet Data Analysis - [CAIDA](http://www.caida.org/data/overview/)
+5. MIT Lincoln Laboratory [DARPA Intrusion Detection Data Sets](https://www.ll.mit.edu/ideval/index.html)
